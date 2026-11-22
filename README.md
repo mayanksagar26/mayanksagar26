@@ -1,10 +1,18 @@
 # Hi, I'm Mayank 👋
 
-📍 Bengaluru | 🎯 In quest of making a Delta 4+ Product | 🤖 Building at the intersection of AI & real-world problems
+**Product builder in Bengaluru** shipping **local-first, privacy-first AI apps** — macOS, Android and web.
+🎯 In quest of making a Delta 4+ Product · 🤖 AI × real-world problems
+
+<sub>🗓️ Last updated: 22 November 2026</sub>
 
 ---
 
-**Stack** — TypeScript · Python · Rust · Kotlin · Next.js / React · Node.js · R · Claude & OpenAI APIs
+## 🔥 Now building
+
+- 🔖 **[Third Street Bookmarks for macOS](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** (v1.2.0) — a native, local-first **AI bookmark manager** for X, Hacker News, YouTube, Instagram and loose links. Search, chat with citations and listen to podcast digests; the AI runs on the **Claude Code / Codex CLI** you already have, with no API key and no upload. Built with **Tauri 2 + Rust + React + a Node sidecar**. Also available as a [browser build](https://github.com/mayanksagar26/third-street-bookmarks).
+- 🧹 **[menlo](https://github.com/mayanksagar26/menlo)** — a native macOS file organiser driven by plain-English rules, with previews and undo.
+
+**Stack** — Tauri · TypeScript · Python · Rust · Kotlin · Next.js / React · Node.js · R · Claude Code · MCP · Claude & OpenAI APIs · SQLite
 
 ---
 
@@ -16,7 +24,7 @@
 
 🔖 **[third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)** — Everything you bookmark, in one place you can search, read and listen to. X, Hacker News, YouTube, Instagram and any loose link in one categorised library, with AI chat that cites what it found, podcast digests with voice, analytics and colour-label triage. Node + React on `localhost`: no API key, nothing leaves your machine, and the AI runs on the coding CLI you already have.
 
-🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — The same library as a native macOS build (v1.2.0): a Tauri shell around a supervised Node sidecar, packaged as a real `.app` and `.dmg` for Apple Silicon. No terminal, no localhost tab.
+🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — ⭐ Featured. The same library as a native macOS build (v1.2.0): a Tauri shell around a supervised Node sidecar, packaged as a real `.app` and `.dmg` for Apple Silicon. No terminal, no localhost tab.
 
 🎬 **[vid-bid](https://github.com/mayanksagar26/vid-bid)** — Swap the product inside a video: upload a clip or paste a YouTube link, pick a detected object, give it a photo of your product, and get the same video back with your product in its place. Free and open source end to end, with no paid APIs, keys or accounts. A fast engine wraps the product onto the tracked shape (SAM 2 + CLIP + YOLO-World), and a realistic engine re-renders the region with the open Wan 2.1 VACE model on your own machine. Includes a CLI and a free Colab GPU notebook. Python + FastAPI.
 
