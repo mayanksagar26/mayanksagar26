@@ -1,6 +1,15 @@
 # Hi, I'm Mayank 👋
 
-📍 Bengaluru | 🎯 In quest of making a Delta 4+ Product | 🤖 Building at the intersection of AI & real-world problems
+**Product-minded AI engineer in Bengaluru** building local-first, privacy-friendly AI apps — macOS (Tauri + Rust), agents, MCP servers and open-source video AI.
+
+🎯 In quest of making a Delta 4+ Product · 📍 Bengaluru · 🗓️ *Last updated: 27 Nov 2026*
+
+`AI agents` · `MCP` · `local-first` · `Claude Code` · `Tauri` · `Rust` · `TypeScript` · `Python` · `Kotlin` · `React` · `Next.js` · `R`
+
+## ⭐ Now building
+
+- 🔖 **[Third Street Bookmarks for Mac](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** (v1.2.0) — a private, local-first AI bookmark manager: X, Hacker News, YouTube, Instagram and any link in one searchable library, with cited AI chat and podcast digests. Runs on your own Claude Code / Codex CLI — no API key, no cloud. Tauri 2 + Rust + Node + React. Browser build: [third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks).
+- 🧹 **[menlo](https://github.com/mayanksagar26/menlo)** — native macOS file organiser with plain-English rules and undo.
 
 ---
 
@@ -67,3 +76,5 @@
 [![X](https://img.shields.io/badge/@mayanksagar26-000000?style=flat&logo=x&logoColor=white)](https://x.com/mayanksagar26)
 [![LinkedIn](https://img.shields.io/badge/mayanksagar26-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/mayanksagar26)
 [![Email](https://img.shields.io/badge/mayanksagar26%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:mayanksagar26@gmail.com)
+
+<sub>Updated 2026-11-27.</sub>
