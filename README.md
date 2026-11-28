@@ -1,6 +1,12 @@
 # Hi, I'm Mayank 👋
 
-📍 Bengaluru | 🎯 In quest of making a Delta 4+ Product | 🤖 Building at the intersection of AI & real-world problems
+📍 Bengaluru | 🎯 In quest of making a Delta 4+ Product | 🤖 Building local-first, agentic AI products for real-world problems
+
+<sub>Last updated: 28 November 2026</sub>
+
+**Now** — shipping [Third Street Bookmarks](https://github.com/mayanksagar26/third-street-bookmarks-macapp), a private, local-first macOS app (Tauri 2 + Rust + React) that turns X, Hacker News, YouTube and Instagram bookmarks into one AI-searchable library — with chat, podcast digests and an MCP server, all running on the Claude Code or Codex CLI you already have. No API key, no cloud.
+
+**Topics I build in** — `local-first` · `on-device AI` · `AI agents` · `MCP (Model Context Protocol)` · `RAG & semantic search` · `Claude Code` · `Tauri` · `macOS & Android apps`
 
 ---
 
@@ -16,7 +22,7 @@
 
 🔖 **[third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)** — Everything you bookmark, in one place you can search, read and listen to. X, Hacker News, YouTube, Instagram and any loose link in one categorised library, with AI chat that cites what it found, podcast digests with voice, analytics and colour-label triage. Node + React on `localhost`: no API key, nothing leaves your machine, and the AI runs on the coding CLI you already have.
 
-🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — The same library as a native macOS build (v1.2.0): a Tauri shell around a supervised Node sidecar, packaged as a real `.app` and `.dmg` for Apple Silicon. No terminal, no localhost tab.
+🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** ⭐ *Featured* — A private, local-first bookmark manager and AI second brain for macOS (v1.2.0). Search, chat with citations, podcast digests and a Laya model trained on your own labels; a Tauri 2 shell around a supervised Node sidecar, shipped as a `.app` / `.dmg` for Apple Silicon. No terminal, no localhost tab, no API key.
 
 🎬 **[vid-bid](https://github.com/mayanksagar26/vid-bid)** — Swap the product inside a video: upload a clip or paste a YouTube link, pick a detected object, give it a photo of your product, and get the same video back with your product in its place. Free and open source end to end, with no paid APIs, keys or accounts. A fast engine wraps the product onto the tracked shape (SAM 2 + CLIP + YOLO-World), and a realistic engine re-renders the region with the open Wan 2.1 VACE model on your own machine. Includes a CLI and a free Colab GPU notebook. Python + FastAPI.
 
