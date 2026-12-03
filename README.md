@@ -1,6 +1,10 @@
 # Hi, I'm Mayank 👋
 
-📍 Bengaluru | 🎯 In quest of making a Delta 4+ Product | 🤖 Building at the intersection of AI & real-world problems
+**AI engineer & product builder in Bengaluru, shipping local-first, privacy-first AI apps for macOS, Android and the web.**
+
+📍 Bengaluru | 🎯 In quest of making a Delta 4+ Product | 🤖 Building at the intersection of AI & real-world problems | 🗓️ Updated December 2026
+
+<sub>Currently into: local-first software · on-device AI · MCP servers · agentic workflows on Claude Code & Codex · Tauri + Rust desktop apps · open-source video AI</sub>
 
 ---
 
@@ -16,7 +20,7 @@
 
 🔖 **[third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)** — Everything you bookmark, in one place you can search, read and listen to. X, Hacker News, YouTube, Instagram and any loose link in one categorised library, with AI chat that cites what it found, podcast digests with voice, analytics and colour-label triage. Node + React on `localhost`: no API key, nothing leaves your machine, and the AI runs on the coding CLI you already have.
 
-🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — The same library as a native macOS build (v1.2.0): a Tauri shell around a supervised Node sidecar, packaged as a real `.app` and `.dmg` for Apple Silicon. No terminal, no localhost tab.
+🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — A native macOS bookmark manager with AI chat, search and podcast digests, fully local. Imports X (Twitter) bookmarks, Hacker News, YouTube and Instagram saves into one categorised library. A Tauri 2 shell around a supervised Node sidecar, shipped as a real `.app` and `.dmg` for Apple Silicon. The AI runs on your own Claude Code or Codex CLI: no API key, no cloud, no account. Latest work (Dec 2026): safer concurrent writes to the shared `~/.tsb` library and favourites that keep their date when refiled. Tauri · Node · React · MIT.
 
 🎬 **[vid-bid](https://github.com/mayanksagar26/vid-bid)** — Swap the product inside a video: upload a clip or paste a YouTube link, pick a detected object, give it a photo of your product, and get the same video back with your product in its place. Free and open source end to end, with no paid APIs, keys or accounts. A fast engine wraps the product onto the tracked shape (SAM 2 + CLIP + YOLO-World), and a realistic engine re-renders the region with the open Wan 2.1 VACE model on your own machine. Includes a CLI and a free Colab GPU notebook. Python + FastAPI.
 
@@ -59,6 +63,10 @@
 🗓️ **EaseMyPlan** — My Google Gen AI hackathon submission (v1).
 
 📝 **Essential Space** — My own take on Essential Space: an Android capture app with a self-hosted Claude processing backend. Python.
+
+---
+
+<sub>Topics: local-first · privacy-first AI · bookmark manager · macOS · Tauri · Rust · MCP · Claude Code · Codex · agents · open source · video AI · Android voice assistant</sub>
 
 ---
 
