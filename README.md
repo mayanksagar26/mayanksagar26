@@ -4,6 +4,8 @@
 
 ---
 
+> 🗓️ Last updated: **4 December 2026** · Currently shipping: local-first, privacy-first AI apps for macOS, built on the coding agents (Claude Code, Codex) you already run.
+
 **Stack** — TypeScript · Python · Rust · Kotlin · Next.js / React · Node.js · R · Claude & OpenAI APIs
 
 ---
@@ -14,9 +16,9 @@
 
 🧹 **[menlo](https://github.com/mayanksagar26/menlo)** — A calmer place for your files. A native macOS app that clears Downloads and Desktop into the folders you choose, by rules you write in plain words — *"anything with the word lease goes here"*. Shows every landing before anything moves, catches byte-identical duplicates, gives screenshots clearer names, and every run can be undone. Works with no AI at all; v0.1.0 for Apple Silicon. Tauri + Rust + React.
 
-🔖 **[third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)** — Everything you bookmark, in one place you can search, read and listen to. X, Hacker News, YouTube, Instagram and any loose link in one categorised library, with AI chat that cites what it found, podcast digests with voice, analytics and colour-label triage. Node + React on `localhost`: no API key, nothing leaves your machine, and the AI runs on the coding CLI you already have.
+🔖 **[third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)** — A local-first, AI-powered bookmark manager and second brain. Everything you save from X (Twitter), Hacker News, YouTube, Instagram and loose links lands in one searchable, auto-categorised library, with chat that cites its sources, podcast-style digests with voice, analytics and colour-label triage. Node + React on `localhost`: no API key, no account, nothing leaves your machine. The AI runs on the Claude Code or Codex CLI you already have.
 
-🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — The same library as a native macOS build (v1.2.0): a Tauri shell around a supervised Node sidecar, packaged as a real `.app` and `.dmg` for Apple Silicon. No terminal, no localhost tab.
+🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — The native **macOS app** version (v1.2.0, Apple Silicon `.dmg`): a Tauri 2 + Rust shell around a supervised Node sidecar, so there's no terminal and no localhost tab. Same library, same `~/.tsb` data as the web build, powered by Claude Code or Codex plus Andrew Farah's Field Theory CLI for X bookmark sync. Great fit if you want a private, offline-first alternative to cloud read-it-later and bookmark tools. Tauri · Rust · React · Node · SQLite · MIT.
 
 🎬 **[vid-bid](https://github.com/mayanksagar26/vid-bid)** — Swap the product inside a video: upload a clip or paste a YouTube link, pick a detected object, give it a photo of your product, and get the same video back with your product in its place. Free and open source end to end, with no paid APIs, keys or accounts. A fast engine wraps the product onto the tracked shape (SAM 2 + CLIP + YOLO-World), and a realistic engine re-renders the region with the open Wan 2.1 VACE model on your own machine. Includes a CLI and a free Colab GPU notebook. Python + FastAPI.
 
@@ -59,6 +61,12 @@
 🗓️ **EaseMyPlan** — My Google Gen AI hackathon submission (v1).
 
 📝 **Essential Space** — My own take on Essential Space: an Android capture app with a self-hosted Claude processing backend. Python.
+
+---
+
+## Topics I build around
+
+`local-first` · `privacy-first AI` · `AI agents` · `MCP (Model Context Protocol)` · `Claude Code` · `Codex CLI` · `Tauri` · `macOS apps` · `bookmark manager` · `second brain` · `open source`
 
 ---
 
