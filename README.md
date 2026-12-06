@@ -1,10 +1,20 @@
 # Hi, I'm Mayank 👋
 
-📍 Bengaluru | 🎯 In quest of making a Delta 4+ Product | 🤖 Building at the intersection of AI & real-world problems
+📍 Bengaluru | 🎯 In quest of making a Delta 4+ Product | 🤖 Building AI agents, MCP servers and local-first apps
+
+I build **local-first, privacy-first AI tools**: native macOS apps (Tauri + Rust), **MCP servers**, agent workflows on **Claude Code** and **Codex**, and open-source video AI. Open to product and AI engineering conversations.
+
+<sub>🗓️ Last updated: 6 December 2026</sub>
+
+## ⭐ Currently shipping
+
+**[Third Street Bookmarks for macOS](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** (v1.2.0, actively maintained) is a native, offline-first **bookmark manager** for Apple Silicon. It pulls X, Hacker News, YouTube and Instagram bookmarks into one searchable library, with **AI chat over your saved links** (with citations), podcast digests and a local categoriser. There is no API key, no account and no upload, because the AI runs on the Claude Code or Codex CLI you already have. Recent work: safer concurrent writes to `~/.tsb`, better chat retrieval, and favourites that keep their date when refiled. Browser build: [third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks).
+
+`#local-first` `#macos` `#tauri` `#rust` `#mcp` `#claude-code` `#ai-agents` `#rag` `#bookmark-manager` `#privacy`
 
 ---
 
-**Stack** — TypeScript · Python · Rust · Kotlin · Next.js / React · Node.js · R · Claude & OpenAI APIs
+**Stack** — TypeScript · Python · Rust · Kotlin · Tauri · Next.js / React · Node.js · MCP · R · Claude & OpenAI APIs · Claude Code · Codex
 
 ---
 
@@ -16,7 +26,7 @@
 
 🔖 **[third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)** — Everything you bookmark, in one place you can search, read and listen to. X, Hacker News, YouTube, Instagram and any loose link in one categorised library, with AI chat that cites what it found, podcast digests with voice, analytics and colour-label triage. Node + React on `localhost`: no API key, nothing leaves your machine, and the AI runs on the coding CLI you already have.
 
-🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — The same library as a native macOS build (v1.2.0): a Tauri shell around a supervised Node sidecar, packaged as a real `.app` and `.dmg` for Apple Silicon. No terminal, no localhost tab.
+🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — The same library as a native macOS build (v1.2.0, updated Dec 2026): a Tauri 2 shell around a supervised Node sidecar, packaged as a real `.app` and `.dmg` for Apple Silicon. No terminal, no localhost tab.
 
 🎬 **[vid-bid](https://github.com/mayanksagar26/vid-bid)** — Swap the product inside a video: upload a clip or paste a YouTube link, pick a detected object, give it a photo of your product, and get the same video back with your product in its place. Free and open source end to end, with no paid APIs, keys or accounts. A fast engine wraps the product onto the tracked shape (SAM 2 + CLIP + YOLO-World), and a realistic engine re-renders the region with the open Wan 2.1 VACE model on your own machine. Includes a CLI and a free Colab GPU notebook. Python + FastAPI.
 
