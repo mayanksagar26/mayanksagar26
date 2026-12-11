@@ -4,6 +4,10 @@
 
 ---
 
+> 🗓️ Last updated: **11 December 2026** · Focus: local-first AI apps, MCP servers, on-device agents, and macOS-native tools powered by the coding CLIs you already use (Claude Code, Codex).
+
+**Topics** — `local-first` · `macos` · `tauri` · `mcp` · `ai-agents` · `claude-code` · `codex-cli` · `bookmarks` · `privacy-first`
+
 **Stack** — TypeScript · Python · Rust · Kotlin · Next.js / React · Node.js · R · Claude & OpenAI APIs
 
 ---
@@ -16,7 +20,7 @@
 
 🔖 **[third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)** — Everything you bookmark, in one place you can search, read and listen to. X, Hacker News, YouTube, Instagram and any loose link in one categorised library, with AI chat that cites what it found, podcast digests with voice, analytics and colour-label triage. Node + React on `localhost`: no API key, nothing leaves your machine, and the AI runs on the coding CLI you already have.
 
-🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — The same library as a native macOS build (v1.2.0): a Tauri shell around a supervised Node sidecar, packaged as a real `.app` and `.dmg` for Apple Silicon. No terminal, no localhost tab.
+🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — A local-first, AI-powered bookmark manager for macOS (v1.2.0, Apple Silicon `.dmg`). Search, chat with and listen to your X, Hacker News, YouTube and Instagram saves in one library. Runs on Claude Code or Codex, so there's no API key, no account and no upload. Built with Tauri 2 around a supervised Node sidecar; shares `~/.tsb` with the browser build. Pairs with my private MCP server so AI assistants can read the same library. Latest: concurrent-write safety and favourites that keep their date when refiled.
 
 🎬 **[vid-bid](https://github.com/mayanksagar26/vid-bid)** — Swap the product inside a video: upload a clip or paste a YouTube link, pick a detected object, give it a photo of your product, and get the same video back with your product in its place. Free and open source end to end, with no paid APIs, keys or accounts. A fast engine wraps the product onto the tracked shape (SAM 2 + CLIP + YOLO-World), and a realistic engine re-renders the region with the open Wan 2.1 VACE model on your own machine. Includes a CLI and a free Colab GPU notebook. Python + FastAPI.
 
