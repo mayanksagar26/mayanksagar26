@@ -2,9 +2,13 @@
 
 📍 Bengaluru | 🎯 In quest of making a Delta 4+ Product | 🤖 Building at the intersection of AI & real-world problems
 
+> **Now:** local-first, privacy-first AI apps that run on your own machine and your own coding agent (Claude Code / Codex), with no API keys or accounts. Shipping native macOS apps with Tauri 2 + Rust. *Last updated: 21 December 2026.*
+
 ---
 
-**Stack** — TypeScript · Python · Rust · Kotlin · Next.js / React · Node.js · R · Claude & OpenAI APIs
+**Stack** — TypeScript · Python · Rust · Kotlin · Tauri 2 · Next.js / React · Node.js · SQLite · MCP (Model Context Protocol) · Claude Code & Codex · Claude & OpenAI APIs · R
+
+**Themes** — `local-first` · `on-device AI` · `AI agents` · `MCP` · `semantic search` · `RAG` · `macOS` · `open source`
 
 ---
 
@@ -16,7 +20,7 @@
 
 🔖 **[third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)** — Everything you bookmark, in one place you can search, read and listen to. X, Hacker News, YouTube, Instagram and any loose link in one categorised library, with AI chat that cites what it found, podcast digests with voice, analytics and colour-label triage. Node + React on `localhost`: no API key, nothing leaves your machine, and the AI runs on the coding CLI you already have.
 
-🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — The same library as a native macOS build (v1.2.0): a Tauri shell around a supervised Node sidecar, packaged as a real `.app` and `.dmg` for Apple Silicon. No terminal, no localhost tab.
+🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — The native macOS app for [Third Street Bookmarks](https://github.com/mayanksagar26/third-street-bookmarks), a local-first bookmark manager with AI search. One searchable library for X (Twitter) bookmarks, Hacker News, YouTube playlists, Instagram saves and any link, with chat over your bookmarks, AI podcast digests, and categorising by regex, Claude, Codex or a local model (Laya) trained on your own labels. v1.2.0 (Oct 2026): a Tauri 2 shell around a supervised Node sidecar, shipped as a real `.app` / `.dmg` for Apple Silicon. Everything stays in `~/.tsb`, shared with the web build. No terminal, no API key, no upload. Tauri + Rust + Node + React + SQLite.
 
 🎬 **[vid-bid](https://github.com/mayanksagar26/vid-bid)** — Swap the product inside a video: upload a clip or paste a YouTube link, pick a detected object, give it a photo of your product, and get the same video back with your product in its place. Free and open source end to end, with no paid APIs, keys or accounts. A fast engine wraps the product onto the tracked shape (SAM 2 + CLIP + YOLO-World), and a realistic engine re-renders the region with the open Wan 2.1 VACE model on your own machine. Includes a CLI and a free Colab GPU notebook. Python + FastAPI.
 
