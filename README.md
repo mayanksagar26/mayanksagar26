@@ -1,66 +1,46 @@
-# Hi, I'm Mayank 👋
+# Mayank Sagar — building local-first AI apps
 
-📍 Bengaluru | 🎯 In quest of making a Delta 4+ Product | 🤖 Building at the intersection of AI & real-world problems
+I make **local-first, privacy-minded AI tools** that run on the coding agent you already have (Claude Code or Codex CLI). Based in Bengaluru, in quest of a Delta 4+ product. 👋
 
----
+<sub>Last updated: 24 December 2026</sub>
 
-**Stack** — TypeScript · Python · Rust · Kotlin · Next.js / React · Node.js · R · Claude & OpenAI APIs
+## Featured: Third Street Bookmarks for macOS
 
----
+**A local-first bookmark manager that puts X, Hacker News, YouTube, Instagram and saved links in one searchable library, with AI chat over your own bookmarks.**
 
-## Projects
+- 💬 Ask questions in plain English and get answers that cite your bookmarks
+- 🤖 AI runs on your Claude Code or Codex CLI, so no separate AI API key
+- 🔒 Your library lives in `~/.tsb` on your Mac, with no app account
+- 🎧 Turn any slice of it into an audio digest
+- 🧩 Tauri 2 + React + Node, MIT licensed, Apple Silicon `.dmg`
 
-### Local-first apps
+**[⬇️ Download](https://github.com/mayanksagar26/third-street-bookmarks-macapp/releases/latest)** · **[Source and docs](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** · [Browser version](https://github.com/mayanksagar26/third-street-bookmarks)
 
-🧹 **[menlo](https://github.com/mayanksagar26/menlo)** — A calmer place for your files. A native macOS app that clears Downloads and Desktop into the folders you choose, by rules you write in plain words — *"anything with the word lease goes here"*. Shows every landing before anything moves, catches byte-identical duplicates, gives screenshots clearer names, and every run can be undone. Works with no AI at all; v0.1.0 for Apple Silicon. Tauri + Rust + React.
+## More projects
 
-🔖 **[third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)** — Everything you bookmark, in one place you can search, read and listen to. X, Hacker News, YouTube, Instagram and any loose link in one categorised library, with AI chat that cites what it found, podcast digests with voice, analytics and colour-label triage. Node + React on `localhost`: no API key, nothing leaves your machine, and the AI runs on the coding CLI you already have.
+| Project | What it does | Built with |
+|---|---|---|
+| 🧹 [menlo](https://github.com/mayanksagar26/menlo) | macOS file organizer for Downloads and Desktop, using plain-word rules with undo. Works without AI | Tauri, Rust, React |
+| 🎬 [vid-bid](https://github.com/mayanksagar26/vid-bid) | Open-source AI product replacement in video, running free with no API keys | Python, FastAPI, SAM 2, Wan VACE |
+| 🎙️ [voice-claw-android](https://github.com/mayanksagar26/voice-claw-android) | TJ, an Android voice assistant for self-hosted OpenClaw agents with on-device speech | Kotlin, Jetpack Compose |
+| 💬 [serenity-chat-insights](https://github.com/mayanksagar26/serenity-chat-insights) | Mental health companion with persona-aware chat | React, TypeScript |
 
-🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — The same library as a native macOS build (v1.2.0): a Tauri shell around a supervised Node sidecar, packaged as a real `.app` and `.dmg` for Apple Silicon. No terminal, no localhost tab.
+**Also built (private):** Third Street MCP (MCP server over my bookmark library) · Sarthi (AI farming assistant, Google Agentic AI Day) · EaseMyPlan (Google Gen AI hackathon) · Essential Space (Android capture app with a self-hosted Claude backend)
 
-🎬 **[vid-bid](https://github.com/mayanksagar26/vid-bid)** — Swap the product inside a video: upload a clip or paste a YouTube link, pick a detected object, give it a photo of your product, and get the same video back with your product in its place. Free and open source end to end, with no paid APIs, keys or accounts. A fast engine wraps the product onto the tracked shape (SAM 2 + CLIP + YOLO-World), and a realistic engine re-renders the region with the open Wan 2.1 VACE model on your own machine. Includes a CLI and a free Colab GPU notebook. Python + FastAPI.
+<details>
+<summary><b>Earlier work: data analysis and learning projects</b></summary>
 
-### AI & Web Apps
+- [Airline-pricing](https://github.com/mayanksagar26/Airline-pricing): economy vs. premium economy pricing across six US airlines (R)
+- [Hotel-Pricing-of-Indian-hotels](https://github.com/mayanksagar26/Hotel-Pricing-of-Indian-hotels): room rent regression and market breakdowns (R)
+- [MBA-Salaries](https://github.com/mayanksagar26/MBA-Salaries): graduate salary regression model (R)
+- [api-samples](https://github.com/mayanksagar26/api-samples): YouTube Data, Analytics and Live Streaming API samples (Java)
+- [imad-app](https://github.com/mayanksagar26/imad-app) · [imad-app-v2](https://github.com/mayanksagar26/imad-app-v2) · [imad-2016-app](https://github.com/mayanksagar26/imad-2016-app) · [hello-world](https://github.com/mayanksagar26/hello-world)
 
-💬 **[serenity-chat-insights](https://github.com/mayanksagar26/serenity-chat-insights)** — Mental health companion app. Built with React + TypeScript; persona-aware conversations and guided next steps.
+</details>
 
-### Mobile & Native
+## Stack
 
-🎙️ **[voice-claw-android](https://github.com/mayanksagar26/voice-claw-android)** — TJ, an Android voice companion for self-hosted OpenClaw agents. Tap an orb, speak, get a spoken reply back — full on-device STT/TTS, no cloud middleman. Named after TJ Detweiler from *Recess*. Built with Jetpack Compose + Kotlin.
-
-### Data Analysis
-
-✈️ **[Airline-pricing](https://github.com/mayanksagar26/Airline-pricing)** — Pricing analysis across six US airlines. Economy vs. Premium Economy seat factors — width, armrest height, and more — modeled in R.
-
-🏨 **[Hotel-Pricing-of-Indian-hotels](https://github.com/mayanksagar26/Hotel-Pricing-of-Indian-hotels)** — Indian hotel room rent pricing analysis with histograms, regression, and market breakdowns in R.
-
-🎓 **[MBA-Salaries](https://github.com/mayanksagar26/MBA-Salaries)** — Regression model in R predicting MBA graduate salaries from independent variables like specialisation, CGPA, and work experience.
-
-### Learning Projects
-
-📺 **[api-samples](https://github.com/mayanksagar26/api-samples)** — YouTube Data API, Analytics API, and Live Streaming API code samples (Java).
-
-🌐 **[imad-app](https://github.com/mayanksagar26/imad-app)** — Base repo for IMAD course application (JavaScript).
-
-🌐 **[imad-app-v2](https://github.com/mayanksagar26/imad-app-v2)** — IMAD V2 course app (JavaScript).
-
-🌐 **[imad-2016-app](https://github.com/mayanksagar26/imad-2016-app)** — IMAD 2016 course app (JavaScript).
-
-👶 **[hello-world](https://github.com/mayanksagar26/hello-world)** — Where it all started.
-
-#### Private projects
-
-<sub>Private repos, so no links.</sub>
-
-🔌 **Third Street MCP** — A private MCP server over my bookmark library: AI assistants can search and read what I've saved, and it publishes my newsletter. TypeScript.
-
-🌾 **Sarthi** — An AI farming assistant, final code built for Google Agentic AI Day.
-
-🗓️ **EaseMyPlan** — My Google Gen AI hackathon submission (v1).
-
-📝 **Essential Space** — My own take on Essential Space: an Android capture app with a self-hosted Claude processing backend. Python.
-
----
+TypeScript · Python · Rust · Kotlin · R · React / Next.js · Node.js · Tauri · Claude and OpenAI APIs
 
 ## Connect
 
