@@ -1,32 +1,37 @@
-# Hi, I'm Mayank 👋
+# Mayank Sagar: building local-first AI apps 👋
 
-📍 Bengaluru | 🎯 In quest of making a Delta 4+ Product | 🤖 Building at the intersection of AI & real-world problems
+I build **local-first, privacy-minded AI tools** for macOS and Android, many of them running on the coding CLI you already have (**Claude Code** or **Codex**).
 
----
+📍 Bengaluru · 🎯 In quest of making a Delta 4+ product · 🗓️ Last updated: **1 January 2027**
 
-**Stack** — TypeScript · Python · Rust · Kotlin · Next.js / React · Node.js · Claude & OpenAI APIs
+**Stack:** TypeScript · Python · Rust · Kotlin · Tauri · Next.js / React · Node.js · Claude & OpenAI APIs
 
-<sub>Last updated: 30 December 2026</sub>
+## ⭐ Featured: Third Street Bookmarks for macOS
 
----
+**A local-first bookmark manager with AI chat.** X (Twitter), Hacker News, YouTube, Instagram and any link in one searchable, categorised, listenable library on your Mac.
 
-## Projects
+- **Chat with your bookmarks** through Claude Code or Codex, with cited answers and no separate API key
+- **Listen** to them as a podcast-style audio digest
+- **Your library stays on your Mac** in `~/.tsb`, with no account
 
-### Local-first apps
+**[Download for macOS (Apple Silicon)](https://github.com/mayanksagar26/third-street-bookmarks-macapp/releases/latest)** · **[Source code](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** · Tauri 2 + React + Node · MIT
 
-🧹 **[menlo](https://github.com/mayanksagar26/menlo)** — A calmer place for your files. A native macOS app that clears Downloads and Desktop into the folders you choose, by rules you write in plain words — *"anything with the word lease goes here"*. Shows every landing before anything moves, catches byte-identical duplicates, gives screenshots clearer names, and every run can be undone. Works with no AI at all; v0.2.0 for Apple Silicon. Tauri + Rust + React.
+![Third Street Bookmarks: one feed for X, Hacker News, YouTube, Instagram and saved links](https://raw.githubusercontent.com/mayanksagar26/third-street-bookmarks-macapp/main/docs/screenshots/02-feed.png)
 
-🔖 **[third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)** — Everything you bookmark, in one place you can search, read and listen to. X, Hacker News, YouTube, Instagram and any loose link in one categorised library, with AI chat that cites what it found, podcast digests with voice, analytics and colour-label triage. Node + React on `localhost`: no API key, nothing leaves your machine, and the AI runs on the coding CLI you already have.
+## More open source
 
-🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — The same library as a native macOS build (v1.2.0): a Tauri shell around a supervised Node sidecar, packaged as a real `.app` and `.dmg` for Apple Silicon. No terminal, no localhost tab.
+| Project | What it does | Built with |
+|---|---|---|
+| **[menlo](https://github.com/mayanksagar26/menlo)** | AI-optional macOS file organiser: clears Downloads and Desktop by rules written in plain words, with preview and undo | Tauri, Rust, React |
+| **[third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)** | The browser build of Third Street Bookmarks, on `localhost` | Node, React |
+| **[vid-bid](https://github.com/mayanksagar26/vid-bid)** | Replace a product inside a video with yours, using open models and no paid APIs | Python, FastAPI, SAM 2 |
+| **[voice-claw-android](https://github.com/mayanksagar26/voice-claw-android)** | The first, open-source version of TJ, my voice AI agent for Android | Kotlin |
 
-🎬 **[vid-bid](https://github.com/mayanksagar26/vid-bid)** — Swap the product inside a video: upload a clip or paste a YouTube link, pick a detected object, give it a photo of your product, and get the same video back with your product in its place. Free and open source end to end, with no paid APIs, keys or accounts. A fast engine wraps the product onto the tracked shape (SAM 2 + CLIP + YOLO-World), and a realistic engine re-renders the region with the open Wan 2.1 VACE model on your own machine. Includes a CLI and a free Colab GPU notebook. Python + FastAPI.
-
-### Private projects
+## Private projects
 
 <sub>The code is private, so links go only to what's public.</sub>
 
-🎙️ **TJ** — My personal AI agent, with its own Android app. I chat with it by text or voice, it can read its replies aloud, and it answers with charts, lists and tables as well as words. Now being rebuilt around one main chat called Desk, plus Tasks and Spaces. Named after TJ Detweiler from *Recess*. Kotlin + Jetpack Compose, with a Python server. The first version is open source: [voice-claw-android](https://github.com/mayanksagar26/voice-claw-android).
+🎙️ **TJ** — My personal AI agent, with its own Android app. I chat with it by text or voice, it can read its replies aloud, and it answers with charts, lists and tables as well as words. Now being rebuilt around one main chat called Desk, plus Tasks and Spaces. Named after TJ Detweiler from *Recess*. Kotlin + Jetpack Compose, with a Python server.
 
 🎲 **WhatTo** — A calm decision assistant for what to watch, read, listen to and eat: answer a couple of questions and get one suggestion. Its party games are free to play at [play.whatto.in](https://play.whatto.in). Next.js + TypeScript.
 
@@ -39,8 +44,6 @@
 🌾 **Sarthi** — An AI farming assistant and Google Agentic AI Hackathon finalist. Farmers send a photo of a crop and ask in their own language, and get answers on crop problems and nearby mandi prices.
 
 🗓️ **EaseMyPlan** — My Google Gen AI hackathon submission (v1).
-
----
 
 ## Connect
 
