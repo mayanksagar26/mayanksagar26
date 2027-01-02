@@ -1,26 +1,29 @@
-# Hi, I'm Mayank 👋
+# Mayank Sagar: building local-first AI apps
 
-📍 Bengaluru | 🎯 In quest of making a Delta 4+ Product | 🤖 Building at the intersection of AI & real-world problems
+I make **local-first AI tools for macOS, Android and the web**, and I'm after a Delta 4+ product. 📍 Bengaluru
 
----
+**Stack:** TypeScript · Python · Rust · Kotlin · Tauri · React / Next.js · Node.js · Claude Code · Codex CLI · MCP
 
-**Stack** — TypeScript · Python · Rust · Kotlin · Next.js / React · Node.js · Claude & OpenAI APIs
+<sub>Last updated: 2 January 2027</sub>
 
-<sub>Last updated: 30 December 2026</sub>
+## Featured: Third Street Bookmarks for macOS
 
----
+**A local-first bookmark manager with AI chat** for X (Twitter), Hacker News, YouTube, Instagram and any link.
+Search, read and listen to everything you've saved. The AI runs on your own Claude Code or Codex CLI, so there's no extra API key or account.
 
-## Projects
+**[Download for macOS (Apple Silicon)](https://github.com/mayanksagar26/third-street-bookmarks-macapp/releases/latest)** · **[Source code](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** · needs Node.js 20+
 
-### Local-first apps
+<a href="https://github.com/mayanksagar26/third-street-bookmarks-macapp"><img src="https://raw.githubusercontent.com/mayanksagar26/third-street-bookmarks-macapp/main/docs/screenshots/02-feed.png" alt="Third Street Bookmarks macOS app: one searchable feed of saved posts, videos and links" width="800"></a>
 
-🧹 **[menlo](https://github.com/mayanksagar26/menlo)** — A calmer place for your files. A native macOS app that clears Downloads and Desktop into the folders you choose, by rules you write in plain words — *"anything with the word lease goes here"*. Shows every landing before anything moves, catches byte-identical duplicates, gives screenshots clearer names, and every run can be undone. Works with no AI at all; v0.2.0 for Apple Silicon. Tauri + Rust + React.
+## Open-source projects
 
-🔖 **[third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)** — Everything you bookmark, in one place you can search, read and listen to. X, Hacker News, YouTube, Instagram and any loose link in one categorised library, with AI chat that cites what it found, podcast digests with voice, analytics and colour-label triage. Node + React on `localhost`: no API key, nothing leaves your machine, and the AI runs on the coding CLI you already have.
-
-🖥️ **[third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp)** — The same library as a native macOS build (v1.2.0): a Tauri shell around a supervised Node sidecar, packaged as a real `.app` and `.dmg` for Apple Silicon. No terminal, no localhost tab.
-
-🎬 **[vid-bid](https://github.com/mayanksagar26/vid-bid)** — Swap the product inside a video: upload a clip or paste a YouTube link, pick a detected object, give it a photo of your product, and get the same video back with your product in its place. Free and open source end to end, with no paid APIs, keys or accounts. A fast engine wraps the product onto the tracked shape (SAM 2 + CLIP + YOLO-World), and a realistic engine re-renders the region with the open Wan 2.1 VACE model on your own machine. Includes a CLI and a free Colab GPU notebook. Python + FastAPI.
+| Project | What it does | Built with |
+|---|---|---|
+| [third-street-bookmarks-macapp](https://github.com/mayanksagar26/third-street-bookmarks-macapp) | Native macOS bookmark manager with AI chat and podcast digests (v1.2.0, MIT) | Tauri, Rust, React |
+| [third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks) | The same library in your browser, served from `localhost` | Node.js, React |
+| [menlo](https://github.com/mayanksagar26/menlo) | macOS file organiser for Downloads and Desktop: rules in plain words, preview and undo, works without AI (v0.2.0) | Tauri, Rust, React |
+| [vid-bid](https://github.com/mayanksagar26/vid-bid) | Swap the product inside a video using open models (SAM 2, Wan 2.1 VACE), no paid APIs | Python, FastAPI |
+| [voice-claw-android](https://github.com/mayanksagar26/voice-claw-android) | Voice AI agent app for Android, the first version of TJ | Kotlin |
 
 ### Private projects
 
